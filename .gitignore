@@ -1,0 +1,6 @@
+.DS_Store
+.openclaw/
+memory/
+MEMORY.md
+.env
+*.log
